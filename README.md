@@ -33,5 +33,5 @@ DreamNest is a beginner-level responsive real estate website created using HTML5
 This is a static student project. Property details are sample content. The inquiry form is a front-end demonstration and does not send or store information. Property images are loaded from Unsplash, so an internet connection is needed to display them.
 
 ## Student
-Name: [Your Name]
-Course: [Your Course]
+Name: [Yashika]
+Course: [Bca(ai&ds]
